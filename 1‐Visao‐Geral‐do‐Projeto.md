@@ -1,5 +1,3 @@
-1‐Visao‐Geral‐do‐Projeto
-Nicollig edited this page yesterday · [1 revision](https://github.com/Nicollig/naturalis/wiki/1%E2%80%90Visao%E2%80%90Geral%E2%80%90do%E2%80%90Projeto/_history)
 🌿 Visão Geral do Projeto – Naturalis
 📘 Resumo do Projeto
 O Naturalis é uma aplicação web e mobile voltada para o comércio de produtos naturais, orgânicos e ecológicos, com foco em sustentabilidade, rastreabilidade e apoio a pequenos produtores.
